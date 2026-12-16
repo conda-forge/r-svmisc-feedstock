@@ -3,7 +3,7 @@
 
 package:
   name: r-svmisc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 737cf33092eb4027884c3e5e7835fef74b7d97bd4051afeb072a40d5d760586a
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
