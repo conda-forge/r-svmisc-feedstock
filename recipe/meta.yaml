@@ -1,18 +1,18 @@
-{% set version = "1.4.3" %}
+{% set version = "1.6.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-svmisc
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/svMisc_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/svMisc/svMisc_{{ version }}.tar.gz
-  sha256: 737cf33092eb4027884c3e5e7835fef74b7d97bd4051afeb072a40d5d760586a
+  sha256: 9bbad23d88afa8c58c6d7fc412329a8de3964c674979c9c3451a9861eeb84255
 
 build:
-  number: 2
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
